@@ -120,6 +120,7 @@ All solved problems organized by pattern/category.
 - [Palindrome Partitioning II](./LeetCode/Hard/Palindrome%20Partitioning%20II) - *Hard*
 
 ## Recursion
+- [Flatten a Multilevel Doubly Linked List](./LeetCode/Medium/Flatten%20a%20Multilevel%20Doubly%20Linked%20List) - *Medium*
 - [Sort an Array](./LeetCode/Medium/Sort%20an%20Array) - *Medium*
 
 ## Linked List
