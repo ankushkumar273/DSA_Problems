@@ -140,4 +140,5 @@ All solved problems organized by pattern/category.
 - [Middle of the Linked List](./LeetCode/Easy/Middle%20of%20the%20Linked%20List) - *Easy*
 
 ## Queue
+- [Implement Stack using Queues](./LeetCode/Easy/Implement%20Stack%20using%20Queues) - *Easy*
 - [Design Circular Queue](./LeetCode/Medium/Design%20Circular%20Queue) - *Medium*
