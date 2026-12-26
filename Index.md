@@ -140,6 +140,7 @@ All solved problems organized by pattern/category.
 - [Middle of the Linked List](./LeetCode/Easy/Middle%20of%20the%20Linked%20List) - *Easy*
 
 ## Queue
+- [Non-overlapping Intervals](./LeetCode/Medium/Non-overlapping%20Intervals) - *Medium*
 - [First Unique Character in a String](./LeetCode/Easy/First%20Unique%20Character%20in%20a%20String) - *Easy*
 - [Implement Stack using Queues](./LeetCode/Easy/Implement%20Stack%20using%20Queues) - *Easy*
 - [Design Circular Queue](./LeetCode/Medium/Design%20Circular%20Queue) - *Medium*
