@@ -117,6 +117,7 @@ All solved problems organized by pattern/category.
 - [Number of Recent Calls](./LeetCode/Easy/Number%20of%20Recent%20Calls) - *Easy*
 
 ## Dynamic Programming
+- [Maximum Profit in Job Scheduling](./LeetCode/Hard/Maximum%20Profit%20in%20Job%20Scheduling) - *Hard*
 - [Palindrome Partitioning II](./LeetCode/Hard/Palindrome%20Partitioning%20II) - *Hard*
 
 ## Recursion
