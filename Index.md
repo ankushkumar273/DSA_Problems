@@ -145,3 +145,6 @@ All solved problems organized by pattern/category.
 - [First Unique Character in a String](./LeetCode/Easy/First%20Unique%20Character%20in%20a%20String) - *Easy*
 - [Implement Stack using Queues](./LeetCode/Easy/Implement%20Stack%20using%20Queues) - *Easy*
 - [Design Circular Queue](./LeetCode/Medium/Design%20Circular%20Queue) - *Medium*
+
+## GreedyApproach
+- [Maximum Units on a Truck](./LeetCode/Easy/Maximum%20Units%20on%20a%20Truck) - *Easy*
