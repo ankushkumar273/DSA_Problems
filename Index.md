@@ -147,4 +147,5 @@ All solved problems organized by pattern/category.
 - [Design Circular Queue](./LeetCode/Medium/Design%20Circular%20Queue) - *Medium*
 
 ## GreedyApproach
+- [Maximum Length of Pair Chain](./LeetCode/Medium/Maximum%20Length%20of%20Pair%20Chain) - *Medium*
 - [Maximum Units on a Truck](./LeetCode/Easy/Maximum%20Units%20on%20a%20Truck) - *Easy*
